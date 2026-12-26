@@ -67,7 +67,11 @@ Ask in plain words:
 
 [Design Polish](https://github.com/DhiranReddy/design-polish) ·
 [Production Ready](https://github.com/DhiranReddy/production-ready) ·
-[Premium Interactions](https://github.com/DhiranReddy/premium-interactions)
+[Premium Interactions](https://github.com/DhiranReddy/premium-interactions) ·
+[Immersive Storefront](https://github.com/DhiranReddy/immersive-storefront) ·
+[Remove AI Tells](https://github.com/DhiranReddy/remove-ai-tells) ·
+[Design Translator](https://github.com/DhiranReddy/design-translator) ·
+[SEO Launch](https://github.com/DhiranReddy/seo-launch)
 
 ## License
 
